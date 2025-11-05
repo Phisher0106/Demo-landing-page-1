@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern Landing Page Demo</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * {margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif;}
+  body {line-height: 1.6; color: #333;}
+  header {display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: #1a73e8; color: white;}
+  header h1 {font-size: 28px; font-weight: 700;}
+  nav a {color: white; text-decoration: none; margin-left: 20px; font-weight: 600; transition: color 0.3s;}
+  nav a:hover {color: #ffd700;}
+  .hero {background: linear-gradient(135deg, #fcd34d, #f97316); color: #fff; text-align: center; padding: 120px 20px;}
+  .hero h2 {font-size: 48px; margin-bottom: 20px;}
+  .hero p {font-size: 20px; margin-bottom: 30px;}
+  .hero button {padding: 12px 30px; font-size: 18px; background: #1a73e8; border: none; border-radius: 6px; cursor: pointer; color: #fff; transition: background 0.3s;}
+  .hero button:hover {background: #0f4bbd;}
+  section {padding: 80px 20px;}
+ .cards {display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;}
+  .card {background: #1a73e8; color: white; padding: 30px; border-radius: 12px; text-align: center; transition: transform 0.3s, box-shadow 0.3s;}
+  .card:hover {transform: translateY(-10px); box-shadow: 0 15px 25px rgba(0,0,0,0.2);}
+  .card h3 {margin-bottom: 15px; font-size: 22px;}
+  .card p {font-size: 16px;}
+  .about {background: #f3f4f6; text-align: center;}
+  .about h2 {font-size: 36px; margin-bottom: 20px;}
+  .about p {max-width: 700px; margin: auto; font-size: 18px;}
+  footer {background: #111; color: #fff; text-align: center; padding: 40px 20px;}
+  footer a {color: #1a73e8; text-decoration: none;}
+  @media (max-width: 600px) {
+    .hero h2 {font-size: 32px;}
+    .hero p {font-size: 16px;}
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>DemoCo</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+<section class="hero">
+  <h2>Build Stunning Landing Pages</h2>
+  <p>Responsive, modern, and visually engaging landing pages that convert visitors into customers.</p>
+  <button>Get Started</button>
+</section>
+<section class="cards">
+  <div class="card">
+    <h3>Responsive Design</h3>
+  <p>Layouts that work on mobile, tablet, and desktop seamlessly.</p>
+  </div>
+  <div class="card">
+    <h3>Conversion Focused</h3>
+    <p>Optimized for call-to-actions to increase leads and sales.</p>
+  </div>
+  <div class="card">
+    <h3>Brand Consistency</h3>
+    <p>Align your landing page perfectly with your brand identity.</p>
+  </div>
+  <div class="card">
+    <h3>Fast Loading</h3>
+    <p>Pages load quickly to keep visitors engaged.</p>
+  </div>
+</section>
+<section class="about">
+  <h2>About DemoCo</h2>
+  <p>We specialize in building landing pages for businesses and startups looking to make a strong impression online. Every design is modern, mobile-friendly, and optimized for conversion.</p>
+</section>
+<footer>
+  &copy; 2025 DemoCo. All rights reserved. <a href="#">Privacy Policy</a>
+</footer>
+</body>
+</html>
